@@ -1,0 +1,9 @@
+{
+  "tracker": "text",
+  "text": { "instructions": "docs/tickets.md", "ticketsDir": "tickets" },
+  "codeHost": { "type": "none" },
+  "specsRoot": "docs/specs",
+  "triage": { "staleDays": 30, "warnAboveTickets": 10 },
+  "setup": ["npm ci"],
+  "verify": ["npm test", "npm run lint", "npm run typecheck"]
+}
